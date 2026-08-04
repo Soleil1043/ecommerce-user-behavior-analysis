@@ -1,0 +1,28 @@
+# 环境变量（含数据库凭证，禁止入库）
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# WorkBuddy 内部
+.workbuddy/
+
+# 临时脚本
+tmp_*.py
